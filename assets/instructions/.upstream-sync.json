@@ -2,7 +2,7 @@
   "sources": [
     {
       "source": "github/awesome-copilot/instructions",
-      "lastSync": "2026-11-02T01:11:13.075Z",
+      "lastSync": "2026-11-30T04:12:16.897Z",
       "files": [
         "a11y.instructions.md",
         "agent-safety.instructions.md",
@@ -103,6 +103,7 @@
         "kubernetes-deployment-best-practices.instructions.md",
         "kubernetes-manifests.instructions.md",
         "langchain-python.instructions.md",
+        "legal-review-triggers.instructions.md",
         "localization.instructions.md",
         "lwc.instructions.md",
         "makefile.instructions.md",
