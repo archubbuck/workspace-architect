@@ -1,5 +1,12 @@
 
 
+## [2.2.193](https://github.com/archubbuck/workspace-architect/compare/v2.2.192...v2.2.193) (2026-12-04)
+
+
+### Bug Fixes
+
+* sync content from upstream resources ([0285608](https://github.com/archubbuck/workspace-architect/commit/0285608e085d694334bd5c6d03bd8bc58b3bb0b2))
+
 ## [2.2.192](https://github.com/archubbuck/workspace-architect/compare/v2.2.191...v2.2.192) (2026-12-02)
 
 
