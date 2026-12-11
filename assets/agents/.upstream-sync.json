@@ -2,7 +2,7 @@
   "sources": [
     {
       "source": "github/awesome-copilot/agents",
-      "lastSync": "2026-11-25T00:24:36.155Z",
+      "lastSync": "2026-12-11T00:26:53.545Z",
       "files": [
         "CSharpExpert.agent.md",
         "Thinking-Beast-Mode.agent.md",
@@ -189,7 +189,6 @@
         "salesforce-expert.agent.md",
         "salesforce-flow.agent.md",
         "salesforce-visualforce.agent.md",
-        "sap-integration-suite-copilot.agent.md",
         "sast-sca-security-analyzer.agent.md",
         "scientific-paper-research.agent.md",
         "se-gitops-ci-specialist.agent.md",
