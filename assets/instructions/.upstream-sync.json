@@ -2,7 +2,7 @@
   "sources": [
     {
       "source": "github/awesome-copilot/instructions",
-      "lastSync": "2026-11-30T04:12:16.897Z",
+      "lastSync": "2026-12-23T03:11:12.166Z",
       "files": [
         "a11y.instructions.md",
         "agent-safety.instructions.md",
@@ -183,6 +183,7 @@
         "sql-sp-generation.instructions.md",
         "svelte.instructions.md",
         "swift-mcp-server.instructions.md",
+        "swift-swiftui-swiftdata.instructions.md",
         "tailwind-v4-vite.instructions.md",
         "taming-copilot.instructions.md",
         "tanstack-start-shadcn-tailwind.instructions.md",

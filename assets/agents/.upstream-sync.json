@@ -2,7 +2,7 @@
   "sources": [
     {
       "source": "github/awesome-copilot/agents",
-      "lastSync": "2026-12-11T00:26:53.545Z",
+      "lastSync": "2026-12-23T03:10:38.315Z",
       "files": [
         "CSharpExpert.agent.md",
         "Thinking-Beast-Mode.agent.md",
@@ -104,6 +104,7 @@
         "implementation-plan.agent.md",
         "insiders-a11y-tracker.agent.md",
         "interview-prep.agent.md",
+        "ios-swift-master.agent.md",
         "janitor.agent.md",
         "java-mcp-expert.agent.md",
         "jfrog-sec.agent.md",
